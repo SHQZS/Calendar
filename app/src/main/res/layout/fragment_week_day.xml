@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.alamkanak.weekview.WeekView
+        android:id="@+id/weekView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:showNowLine="true"
+        app:hourHeight="60dp"
+        app:columnGap="2dp"
+        app:eventTextColor="@android:color/white"
+        app:defaultEventColor="?attr/colorPrimary"
+        app:todayBackgroundColor="#1A2196F3" />
+</FrameLayout>
